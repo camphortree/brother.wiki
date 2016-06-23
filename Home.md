@@ -10,7 +10,7 @@
     - 複数通知出せるか？
   - [Notification](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/notifications/android/local_notifications_in_android/)
     - ロック画面表示に通知更新
-    - DB(SQLite)
+  - DB(SQLite)
   - データ設計
     - 移動時間
       - 決め打ちにする(太田さんが実測した値で)
