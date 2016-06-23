@@ -8,10 +8,10 @@
 - 設計
   - [位置情報API](https://developer.xamarin.com/guides/android/platform_features/maps_and_location/)
     - 複数通知出せるか？
-  - DB(SQLite)
   - [Notification](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/notifications/android/local_notifications_in_android/)
     - ロック画面表示に通知更新
   - データ設計
     - 決め打ちにする(太田さんが実測した値で)
+    - ~~DB(SQLite)~~
     - ~~徒歩/走るの判別->MotionSensor~~
     - ~~時間算出方式=行き/帰りごとの経過時間(徒歩/走る)の平均値~~
