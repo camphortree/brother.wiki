@@ -10,8 +10,11 @@
     - 複数通知出せるか？
   - [Notification](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/notifications/android/local_notifications_in_android/)
     - ロック画面表示に通知更新
+    - DB(SQLite)
   - データ設計
-    - 決め打ちにする(太田さんが実測した値で)
-    - ~~DB(SQLite)~~
+    - 移動時間
+      - 決め打ちにする(太田さんが実測した値で)
+    - 時刻表
+      - 海老名駅のデータを使う
     - ~~徒歩/走るの判別->MotionSensor~~
     - ~~時間算出方式=行き/帰りごとの経過時間(徒歩/走る)の平均値~~
